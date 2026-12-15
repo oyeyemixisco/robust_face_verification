@@ -8,6 +8,17 @@ The application combines **FaceNet identity verification** with **MiniFASNet pas
 
 > **Scope:** This is a prototype; it does not create an authenticated application session.
 
+<img width="1792" height="1120" alt="Screenshot 2026-12-15 at 11 07 34" src="https://github.com/user-attachments/assets/24b11beb-33ce-4feb-9fc5-4489baf75b24" />
+
+<img width="1792" height="1120" alt="Screenshot 2026-12-15 at 11 07 42" src="https://github.com/user-attachments/assets/1ec2b8a4-6781-45cf-9509-c69e19c58754" />
+
+<img width="1792" height="1120" alt="Screenshot 2026-12-15 at 11 08 34" src="https://github.com/user-attachments/assets/81f01dde-427b-4f10-a228-d2a33d72702b" />
+
+<img width="1792" height="1120" alt="Screenshot 2026-12-15 at 11 08 05" src="https://github.com/user-attachments/assets/1075a263-8ae7-4c33-8cb1-c56e01713b60" />
+
+
+
+
 ## Key features
 
 - **Three primary actions:** Start Camera, Enrol Face, and Authenticate.
