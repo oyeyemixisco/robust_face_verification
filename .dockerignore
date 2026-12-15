@@ -1,0 +1,28 @@
+# Exclude private and local-only files from the build context.
+.git/
+.gitignore
+.env
+.env.*
+!.env.example
+.DS_Store
+__pycache__/
+**/__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+env/
+conda-env/
+*.zip
+*.log
+
+# Exclude enrolled faces/embeddings and debug photos.
+data/enrollment/
+data/results/
+
+# Exclude model caches (mounted separately at runtime).
+deepface_cache/
+
+# Exclude local previews, if any.
+*_preview.png

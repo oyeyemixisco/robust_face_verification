@@ -1,0 +1,5 @@
+# Keep the versions and AI libraries used in the working project.
+-r requirements.txt
+
+# Production HTTP server for the local educational demo.
+gunicorn==23.0.0

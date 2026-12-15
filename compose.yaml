@@ -1,0 +1,33 @@
+name: faceid-classroom
+
+services:
+  faceid:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: faceid-classroom:latest
+    platform: linux/amd64
+    ports:
+      - "127.0.0.1:5000:5000"
+    env_file:
+      - .env
+    environment:
+      PYTHONUNBUFFERED: "1"
+    volumes:
+      - ./data/enrollment:/app/data/enrollment
+      - ./data/results:/app/data/results
+      - ./deepface_cache:/root/.deepface
+      - ./templates:/app/templates
+      - ./static:/app/static
+      - ./src:/app/src
+      - ./app.py:/app/app.py
+    healthcheck:
+      test:
+        - CMD
+        - python
+        - -c
+        - "import urllib.request; urllib.request.urlopen('http://127.0.0.1:5000/', timeout=10).read()"
+      interval: 30s
+      timeout: 15s
+      start_period: 90s
+      retries: 3
